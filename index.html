@@ -2042,7 +2042,7 @@
           <ul class="footer-links">
             <li>
               <a href="#connect" data-config-link="linkedin" data-fallback-modal="General" id="footer-linkedin">
-                LinkedIn
+                Connect with me on LinkedIn
               </a>
             </li>
             <li>
@@ -2053,11 +2053,6 @@
             <li>
               <a href="#connect" data-config-link="curie" data-fallback-modal="Curie Collective" id="footer-curie">
                 The Curie Collective
-              </a>
-            </li>
-            <li>
-              <a href="#connect" data-config-link="email" data-fallback-modal="Speaking" id="footer-email">
-                Email / Speaking Inquiries
               </a>
             </li>
           </ul>
@@ -2153,7 +2148,7 @@
 
         <div class="modal-form-footer">
           <span class="modal-direct-note" id="modal-direct-note">
-            Prefer direct outreach? Update <code>SITE_CONFIG</code> to enable one-click email.
+            <a href="https://www.linkedin.com/in/preetharam/" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn</a>
           </span>
           <button type="submit" class="btn btn-primary" id="modal-submit-btn">
             Prepare Inquiry
@@ -2171,11 +2166,11 @@
         </span>
         <h3>Thank you for reaching out, <span id="success-name">friend</span>.</h3>
         <p id="success-message-text">
-          Your inquiry has been formatted and is ready to send. Copy your note below or launch your email client directly.
+          Your note is ready. Copy your inquiry summary below and send it over via LinkedIn.
         </p>
         <div class="success-actions">
-          <a href="#connect" class="btn btn-primary" id="success-mailto-btn" style="display: none;">
-            Open in Email App
+          <a href="https://www.linkedin.com/in/preetharam/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="success-mailto-btn">
+            Connect with me on LinkedIn
           </a>
           <button type="button" class="btn btn-secondary" id="copy-inquiry-btn">
             Copy Inquiry Summary
@@ -2203,7 +2198,6 @@
         linkedinUrl: 'https://www.linkedin.com/in/preetharam/',
         pier70Url: 'https://www.pier70ventures.com/',
         curieCollectiveUrl: 'https://curiecollective.org/',
-        contactEmail: 'preetharam00@gmail.com',
       };
 
       // Enable progressive scroll-reveal styling
@@ -2224,7 +2218,7 @@
       handleScroll();
       window.addEventListener('scroll', handleScroll, { passive: true });
 
-      // Configure external / email links safely from SITE_CONFIG
+      // Configure external links safely from SITE_CONFIG
       const isValidHttpUrl = (val) => typeof val === 'string' && /^https?:\/\//i.test(val.trim());
       const isValidEmail = (val) => typeof val === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim());
 
@@ -2232,17 +2226,13 @@
         linkedin: SITE_CONFIG.linkedinUrl,
         pier70: SITE_CONFIG.pier70Url,
         curie: SITE_CONFIG.curieCollectiveUrl,
-        email: SITE_CONFIG.contactEmail,
       };
 
       document.querySelectorAll('[data-config-link]').forEach((el) => {
         const key = el.getAttribute('data-config-link');
         const configured = linkMap[key] || '';
 
-        if (key === 'email' && isValidEmail(configured)) {
-          el.setAttribute('href', 'mailto:' + configured.trim());
-          el.removeAttribute('data-fallback-modal');
-        } else if (isValidHttpUrl(configured)) {
+        if (isValidHttpUrl(configured)) {
           el.setAttribute('href', configured.trim());
           el.setAttribute('target', '_blank');
           el.setAttribute('rel', 'noopener noreferrer');
@@ -2258,17 +2248,11 @@
         }
       });
 
-      // Update direct email note inside modal
+      // Update direct outreach note inside modal to point to LinkedIn
       const modalDirectNote = document.getElementById('modal-direct-note');
-      if (modalDirectNote) {
-        if (isValidEmail(SITE_CONFIG.contactEmail)) {
-          const cleanEmail = SITE_CONFIG.contactEmail.trim();
-          modalDirectNote.innerHTML = 'Or email directly at <a href="mailto:' + cleanEmail + '">' + cleanEmail + '</a>.';
-        } else if (isValidHttpUrl(SITE_CONFIG.contactEmail)) {
-          modalDirectNote.innerHTML = 'Or submit via the <a href="' + SITE_CONFIG.contactEmail.trim() + '" target="_blank" rel="noopener noreferrer">direct inquiry form</a>.';
-        } else {
-          modalDirectNote.textContent = 'Submissions generate a formatted note you can copy or send directly.';
-        }
+      if (modalDirectNote && isValidHttpUrl(SITE_CONFIG.linkedinUrl)) {
+        const cleanLinkedIn = SITE_CONFIG.linkedinUrl.trim();
+        modalDirectNote.innerHTML = '<a href="' + cleanLinkedIn + '" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn</a>';
       }
 
       // Mobile Navigation Drawer
@@ -2479,15 +2463,8 @@
           }
 
           if (successMailtoBtn) {
-            if (isValidEmail(SITE_CONFIG.contactEmail)) {
-              const mailtoHref =
-                'mailto:' +
-                SITE_CONFIG.contactEmail.trim() +
-                '?subject=' +
-                encodeURIComponent(subject) +
-                '&body=' +
-                encodeURIComponent(latestSummaryText);
-              successMailtoBtn.setAttribute('href', mailtoHref);
+            if (isValidHttpUrl(SITE_CONFIG.linkedinUrl)) {
+              successMailtoBtn.setAttribute('href', SITE_CONFIG.linkedinUrl.trim());
               successMailtoBtn.style.display = 'inline-flex';
             } else {
               successMailtoBtn.style.display = 'none';
