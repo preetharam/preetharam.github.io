@@ -1,0 +1,2531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preetha Ram, PhD — Investor, Scientist &amp; Ecosystem Builder</title>
+  <meta name="description" content="Preetha Ram, PhD — Managing Partner &amp; CTO at Pier 70 Ventures, Co-Founder of The Curie Collective, and former Dean of Science at Emory College. Turning scientific breakthroughs into real-world impact in women's health, AI, and education." />
+  <meta property="og:title" content="Preetha Ram, PhD — Investor, Scientist &amp; Ecosystem Builder" />
+  <meta property="og:description" content="Turning scientific breakthroughs and bold ideas into real-world impact—in women’s health, AI, and education." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./preetha-ram.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235B21B6'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='28' font-weight='600'%3EPR%3C/text%3E%3C/svg%3E" />
+
+  <!-- Editorial Typography: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-alabaster: #FAF9F6;
+      --bg-warm-tint: #F4F1EA;
+      --bg-surface: #FFFFFF;
+      --text-primary: #1E293B;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --border-stone: #E7E5E4;
+      --border-strong: #D6D3D1;
+      --accent-violet: #5B21B6;
+      --accent-violet-hover: #4C1D95;
+      --accent-violet-soft: rgba(91, 33, 182, 0.07);
+      --accent-teal: #0D9488;
+      --accent-teal-hover: #0F766E;
+      --accent-teal-soft: rgba(13, 148, 136, 0.08);
+
+      --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-pill: 999px;
+
+      --shadow-card: 0 1px 2px rgba(30, 41, 59, 0.04), 0 8px 24px -12px rgba(30, 41, 59, 0.08);
+      --shadow-card-hover: 0 4px 12px rgba(30, 41, 59, 0.06), 0 18px 36px -14px rgba(30, 41, 59, 0.12);
+      --shadow-portrait: 0 20px 50px -18px rgba(30, 41, 59, 0.18), 0 4px 14px rgba(30, 41, 59, 0.06);
+      --shadow-modal: 0 24px 64px -12px rgba(15, 23, 42, 0.24), 0 8px 24px -8px rgba(15, 23, 42, 0.12);
+
+      --container-max: 1180px;
+      --nav-height: 76px;
+      --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+      --transition-med: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 24px);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--bg-alabaster);
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-violet);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      z-index: 200;
+      padding: 10px 16px;
+      background: var(--accent-violet);
+      color: #FFFFFF;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(20px, 4vw, 40px);
+    }
+
+    /* ==================== Sticky Navigation ==================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-height);
+      background-color: rgba(250, 249, 246, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .site-header.is-scrolled {
+      background-color: rgba(250, 249, 246, 0.96);
+      border-bottom-color: var(--border-stone);
+      box-shadow: 0 1px 12px rgba(30, 41, 59, 0.04);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-serif);
+      font-size: 1.375rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      transition: color var(--transition-fast);
+    }
+
+    .brand-wordmark:hover {
+      color: var(--accent-violet);
+    }
+
+    .brand-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--accent-teal);
+      margin-bottom: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(18px, 2.4vw, 32px);
+    }
+
+    .nav-link {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      position: relative;
+      padding-block: 6px;
+      transition: color var(--transition-fast);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background-color: var(--accent-violet);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform var(--transition-fast);
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--text-primary);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1;
+      padding: 13px 22px;
+      border-radius: var(--radius-pill);
+      border: 1px solid transparent;
+      transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-violet);
+      color: #FFFFFF;
+      box-shadow: 0 2px 10px rgba(91, 33, 182, 0.18);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-violet-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(91, 33, 182, 0.24);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-surface);
+      border-color: var(--accent-violet);
+      color: var(--accent-violet);
+      transform: translateY(-1px);
+    }
+
+    .btn-nav {
+      padding: 10px 19px;
+      font-size: 0.875rem;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-stone);
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      transition: border-color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .mobile-menu-btn:hover {
+      border-color: var(--border-strong);
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: var(--nav-height) 0 auto 0;
+      z-index: 95;
+      background-color: var(--bg-alabaster);
+      border-bottom: 1px solid var(--border-stone);
+      padding: 20px clamp(20px, 4vw, 40px) 28px;
+      box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.14);
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mobile-drawer-links .nav-link {
+      font-size: 1.0625rem;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-stone);
+    }
+
+    .mobile-drawer-links .nav-link::after {
+      display: none;
+    }
+
+    .mobile-drawer-links .btn {
+      margin-top: 14px;
+      width: 100%;
+    }
+
+    /* ==================== Typography Helpers ==================== */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-teal);
+    }
+
+    .eyebrow-rule {
+      width: 24px;
+      height: 1.5px;
+      background-color: var(--accent-teal);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      color: var(--text-primary);
+      margin: 0;
+      font-weight: 600;
+    }
+
+    .section {
+      padding-block: clamp(68px, 8.5vw, 112px);
+    }
+
+    .section-tint {
+      background-color: var(--bg-warm-tint);
+      border-top: 1px solid var(--border-stone);
+      border-bottom: 1px solid var(--border-stone);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: clamp(36px, 5vw, 56px);
+    }
+
+    .section-title {
+      font-size: clamp(1.875rem, 3.2vw, 2.625rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin-top: 14px;
+    }
+
+    .section-subtitle {
+      margin: 16px 0 0;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+
+    /* ==================== Hero Split ==================== */
+    .hero {
+      padding-block: clamp(44px, 6.5vw, 88px) clamp(56px, 7vw, 92px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr);
+      gap: clamp(36px, 5.5vw, 76px);
+      align-items: center;
+    }
+
+    .hero-headline {
+      font-size: clamp(2.25rem, 4.1vw, 3.375rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin-top: 20px;
+      color: var(--text-primary);
+    }
+
+    .hero-headline em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--accent-violet);
+    }
+
+    .hero-subheadline {
+      margin: 24px 0 0;
+      font-size: clamp(1.03125rem, 1.35vw, 1.15625rem);
+      line-height: 1.72;
+      color: var(--text-secondary);
+      max-width: 58ch;
+    }
+
+    .hero-subheadline strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .hero-meta {
+      margin-top: 32px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-stone);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-meta-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--accent-teal);
+    }
+
+    .hero-media {
+      position: relative;
+      justify-self: end;
+      width: 100%;
+      max-width: 440px;
+    }
+
+    .portrait-stage {
+      position: relative;
+    }
+
+    .portrait-backdrop {
+      position: absolute;
+      inset: 14px -14px -14px 14px;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-warm-tint);
+      border: 1px solid var(--border-stone);
+      z-index: 0;
+    }
+
+    .portrait-frame {
+      position: relative;
+      z-index: 1;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background-color: #ECE9E4;
+      border: 1px solid var(--border-stone);
+      box-shadow: var(--shadow-portrait);
+      aspect-ratio: 4 / 4.6;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .portrait-frame:hover img {
+      transform: scale(1.02);
+    }
+
+    .portrait-caption {
+      position: relative;
+      z-index: 2;
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      padding-inline: 4px;
+    }
+
+    .portrait-caption strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* ==================== Credibility Strip ==================== */
+    .credibility-strip {
+      border-top: 1px solid var(--border-stone);
+      border-bottom: 1px solid var(--border-stone);
+      background-color: var(--bg-surface);
+      padding-block: 26px;
+    }
+
+    .credibility-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .credibility-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .credibility-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px 24px;
+    }
+
+    .credibility-item {
+      font-family: var(--font-serif);
+      font-size: clamp(1.02rem, 1.45vw, 1.18rem);
+      font-weight: 500;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .credibility-item:not(:last-child)::after {
+      content: "·";
+      font-family: var(--font-sans);
+      color: var(--accent-teal);
+      font-weight: 600;
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    /* ==================== What I Do (3 Pillars) ==================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .pillar-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 32px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-fast);
+      position: relative;
+      scroll-margin-top: calc(var(--nav-height) + 28px);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--border-strong);
+    }
+
+    .pillar-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .pillar-index {
+      font-family: var(--font-serif);
+      font-size: 0.9375rem;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+
+    .pillar-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+    }
+
+    .pillar-tag--violet {
+      color: var(--accent-violet);
+      background-color: var(--accent-violet-soft);
+    }
+
+    .pillar-tag--teal {
+      color: var(--accent-teal);
+      background-color: var(--accent-teal-soft);
+    }
+
+    .pillar-title {
+      font-size: 1.4375rem;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .pillar-org {
+      margin-top: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent-violet);
+    }
+
+    .pillar-org--teal {
+      color: var(--accent-teal);
+    }
+
+    .pillar-desc {
+      margin: 16px 0 0;
+      font-size: 0.96875rem;
+      line-height: 1.68;
+      color: var(--text-secondary);
+      flex-grow: 1;
+    }
+
+    .pillar-highlights {
+      list-style: none;
+      margin: 20px 0 0;
+      padding: 18px 0 0;
+      border-top: 1px solid var(--border-stone);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .pillar-highlights li {
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+    }
+
+    .pillar-highlights li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--accent-teal);
+      flex-shrink: 0;
+      transform: translateY(-2px);
+    }
+
+    .pillar-link {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent-violet);
+      transition: gap var(--transition-fast), color var(--transition-fast);
+    }
+
+    .pillar-link:hover {
+      color: var(--accent-violet-hover);
+      gap: 11px;
+    }
+
+    .pillar-link--teal {
+      color: var(--accent-teal);
+    }
+
+    .pillar-link--teal:hover {
+      color: var(--accent-teal-hover);
+    }
+
+    /* ==================== My Story & Timeline ==================== */
+    .story-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: clamp(40px, 6vw, 84px);
+      align-items: start;
+    }
+
+    .story-bio {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      font-size: 1.03125rem;
+      line-height: 1.76;
+      color: var(--text-secondary);
+    }
+
+    .story-bio p {
+      margin: 0;
+    }
+
+    .story-bio strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .credentials-bar {
+      margin-top: 30px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-stone);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .credential-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .credential-degree {
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .credential-school {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .timeline {
+      position: relative;
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 19px;
+      top: 20px;
+      bottom: 20px;
+      width: 1px;
+      background: linear-gradient(to bottom, var(--accent-teal), var(--accent-violet));
+      opacity: 0.35;
+    }
+
+    .timeline-step {
+      position: relative;
+      display: grid;
+      grid-template-columns: 40px minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .timeline-marker {
+      position: relative;
+      z-index: 1;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--accent-violet);
+      box-shadow: 0 2px 8px rgba(30, 41, 59, 0.05);
+      transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .timeline-step:nth-child(even) .timeline-marker {
+      color: var(--accent-teal);
+    }
+
+    .timeline-step:hover .timeline-marker {
+      background-color: var(--accent-violet);
+      border-color: var(--accent-violet);
+      color: #FFFFFF;
+    }
+
+    .timeline-step:nth-child(even):hover .timeline-marker {
+      background-color: var(--accent-teal);
+      border-color: var(--accent-teal);
+      color: #FFFFFF;
+    }
+
+    .timeline-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+      transition: border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .timeline-step:hover .timeline-card {
+      border-color: var(--border-strong);
+      transform: translateX(3px);
+    }
+
+    .timeline-kicker {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-teal);
+    }
+
+    .timeline-step:nth-child(odd) .timeline-kicker {
+      color: var(--accent-violet);
+    }
+
+    .timeline-title {
+      font-size: 1.1875rem;
+      line-height: 1.3;
+      margin-top: 4px;
+    }
+
+    .timeline-desc {
+      margin: 8px 0 0;
+      font-size: 0.9125rem;
+      line-height: 1.62;
+      color: var(--text-secondary);
+    }
+
+    /* ==================== Perspectives, Talks & Press ==================== */
+    .section-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: clamp(36px, 5vw, 52px);
+    }
+
+    .section-header-row .section-header {
+      margin-bottom: 0;
+    }
+
+    .perspectives-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .perspective-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 28px 26px 26px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-fast);
+    }
+
+    .perspective-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--border-strong);
+    }
+
+    .perspective-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-stone);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .perspective-venue {
+      color: var(--accent-teal);
+    }
+
+    .perspective-type {
+      color: var(--text-muted);
+    }
+
+    .perspective-title {
+      font-size: 1.375rem;
+      line-height: 1.28;
+      letter-spacing: -0.015em;
+      margin-top: 20px;
+    }
+
+    .perspective-summary {
+      margin: 14px 0 0;
+      font-size: 0.95rem;
+      line-height: 1.68;
+      color: var(--text-secondary);
+      flex-grow: 1;
+    }
+
+    .perspective-footer {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-stone);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .perspective-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent-violet);
+      background: none;
+      border: none;
+      padding: 0;
+      transition: gap var(--transition-fast), color var(--transition-fast);
+    }
+
+    .perspective-action:hover {
+      color: var(--accent-violet-hover);
+      gap: 10px;
+    }
+
+    /* ==================== Story Photo & Personal Interests ==================== */
+    .story-photo {
+      margin: 28px 0 0;
+    }
+
+    .story-photo-frame {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-stone);
+      background-color: var(--bg-surface);
+      box-shadow: var(--shadow-card);
+      aspect-ratio: 4 / 3;
+    }
+
+    .story-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .story-photo-frame:hover img {
+      transform: scale(1.02);
+    }
+
+    .story-photo-caption {
+      margin-top: 10px;
+      font-size: 0.8125rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    .story-photo-caption strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .interests-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .interest-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+      padding: 28px 28px 26px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition-med), box-shadow var(--transition-med), border-color var(--transition-fast);
+    }
+
+    .interest-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--border-strong);
+    }
+
+    .interest-kicker {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-teal);
+    }
+
+    .interest-card:nth-child(odd) .interest-kicker {
+      color: var(--accent-violet);
+    }
+
+    .interest-title {
+      font-size: 1.3125rem;
+      line-height: 1.28;
+      letter-spacing: -0.015em;
+      margin-top: 8px;
+    }
+
+    .interest-desc {
+      margin: 12px 0 0;
+      font-size: 0.95rem;
+      line-height: 1.68;
+      color: var(--text-secondary);
+    }
+
+    .interests-thesis {
+      margin-top: 28px;
+      padding: 22px 26px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-left: 3px solid var(--accent-violet);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-serif);
+      font-size: clamp(1.0625rem, 1.5vw, 1.21875rem);
+      line-height: 1.55;
+      color: var(--text-primary);
+      font-style: italic;
+    }
+
+    /* ==================== Warm CTA Band & Footer ==================== */
+    .connect-band {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-lg);
+      padding: clamp(32px, 5vw, 56px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) auto;
+      gap: 28px 40px;
+      align-items: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .connect-band-title {
+      font-size: clamp(1.625rem, 2.8vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+
+    .connect-band-text {
+      margin: 14px 0 0;
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 54ch;
+    }
+
+    .connect-band-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: flex-end;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border-stone);
+      background-color: var(--bg-warm-tint);
+      padding-block: 56px 40px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 0.85fr));
+      gap: 36px 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border-stone);
+    }
+
+    .footer-tagline {
+      margin: 12px 0 0;
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      max-width: 38ch;
+      line-height: 1.65;
+    }
+
+    .footer-heading {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      background: none;
+      border: none;
+      padding: 0;
+      text-align: left;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color var(--transition-fast);
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: var(--accent-violet);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84375rem;
+      color: var(--text-muted);
+    }
+
+    /* ==================== Interactive Connect Modal ==================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background-color: rgba(15, 23, 42, 0.52);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 220ms ease, visibility 220ms ease;
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 560px;
+      max-height: calc(100vh - 40px);
+      overflow-y: auto;
+      background-color: var(--bg-alabaster);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-modal);
+      padding: clamp(24px, 4vw, 36px);
+      position: relative;
+      transform: translateY(14px) scale(0.985);
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-backdrop.is-open .modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .modal-title {
+      font-size: 1.625rem;
+      line-height: 1.2;
+      margin-top: 8px;
+    }
+
+    .modal-subtitle {
+      margin: 8px 0 0;
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-stone);
+      background-color: var(--bg-surface);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .modal-close:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+      background-color: var(--bg-warm-tint);
+    }
+
+    .inquiry-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .inquiry-tab {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-stone);
+      background-color: var(--bg-surface);
+      color: var(--text-secondary);
+      transition: all var(--transition-fast);
+    }
+
+    .inquiry-tab:hover {
+      border-color: var(--accent-violet);
+      color: var(--accent-violet);
+    }
+
+    .inquiry-tab.is-selected {
+      background-color: var(--accent-violet);
+      border-color: var(--accent-violet);
+      color: #FFFFFF;
+    }
+
+    .modal-form {
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      color: var(--text-primary);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--accent-violet);
+      box-shadow: 0 0 0 3px var(--accent-violet-soft);
+    }
+
+    .form-textarea {
+      min-height: 108px;
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    .form-error {
+      font-size: 0.8125rem;
+      color: #B91C1C;
+      display: none;
+    }
+
+    .form-error.is-visible {
+      display: block;
+    }
+
+    .modal-form-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .modal-direct-note {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .modal-direct-note a {
+      color: var(--accent-teal);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .modal-success {
+      display: none;
+      margin-top: 22px;
+      padding: 24px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-stone);
+      border-radius: var(--radius-md);
+    }
+
+    .modal-success.is-visible {
+      display: block;
+    }
+
+    .success-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent-teal);
+      background-color: var(--accent-teal-soft);
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+    }
+
+    .modal-success h3 {
+      font-size: 1.3125rem;
+      margin-top: 14px;
+    }
+
+    .modal-success p {
+      margin: 8px 0 0;
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+    }
+
+    .success-actions {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* ==================== Subtle Reveal Motion ==================== */
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: opacity 540ms cubic-bezier(0.22, 1, 0.36, 1), transform 540ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .js-ready .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .js-ready .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .js-ready .reveal,
+      .reveal,
+      .pillar-card,
+      .perspective-card,
+      .portrait-frame img,
+      .btn {
+        transition: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+
+    /* ==================== Responsive Breakpoints ==================== */
+    @media (max-width: 1024px) {
+      .pillars-grid,
+      .perspectives-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .connect-band {
+        grid-template-columns: 1fr;
+      }
+
+      .connect-band-actions {
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-media {
+        justify-self: center;
+        max-width: 390px;
+      }
+
+      .portrait-backdrop {
+        inset: 10px -10px -10px 10px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .pillars-grid,
+      .perspectives-grid,
+      .interests-grid,
+      .form-row,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .credentials-bar {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .credibility-item:not(:last-child)::after {
+        display: none;
+      }
+
+      .credibility-list {
+        gap: 10px 20px;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== 1. Sticky Top Navigation ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-wordmark" aria-label="Preetha Ram — Home">
+        Preetha Ram<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#story" class="nav-link" data-nav-link>About</a>
+        <a href="#investing" class="nav-link" data-nav-link>Investing</a>
+        <a href="#curie-collective" class="nav-link" data-nav-link>Curie Collective</a>
+        <a href="#perspectives" class="nav-link" data-nav-link>Speaking &amp; Writing</a>
+        <button type="button" class="btn btn-primary btn-nav" id="nav-connect-btn" data-open-modal="General">
+          Connect
+        </button>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobile-menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+      <a href="#story" class="nav-link" data-mobile-link>About</a>
+      <a href="#investing" class="nav-link" data-mobile-link>Investing</a>
+      <a href="#curie-collective" class="nav-link" data-mobile-link>Curie Collective</a>
+      <a href="#perspectives" class="nav-link" data-mobile-link>Speaking &amp; Writing</a>
+      <button type="button" class="btn btn-primary" data-open-modal="General" data-mobile-link>
+        Connect
+      </button>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== 2. Hero Split ==================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span>INVESTOR · SCIENTIST · ECOSYSTEM BUILDER</span>
+          </div>
+
+          <h1 class="hero-headline" id="hero-heading">
+            Turning scientific breakthroughs and bold ideas into <em>real-world impact</em>—in women’s health, AI, and education.
+          </h1>
+
+          <p class="hero-subheadline">
+            I am a scientist turned entrepreneur and venture investor—serving as Managing Partner &amp; CTO at
+            <strong>Pier 70 Ventures</strong>, Co-Founder of <strong>The Curie Collective</strong>, and formerly the first
+            <strong>Dean of Science at Emory College</strong>. I back visionary founders and build ecosystems that move
+            high-conviction science from discovery to scale.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary" id="hero-explore-btn">
+              Explore My Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-speak-btn" data-open-modal="Speaking">
+              Invite Me to Speak
+            </button>
+          </div>
+
+          <div class="hero-meta" aria-label="Key highlights">
+            <span class="hero-meta-item">
+              <span class="hero-meta-dot" aria-hidden="true"></span>
+              Best Healthcare VC 2026 (ACG)
+            </span>
+            <span class="hero-meta-item">
+              <span class="hero-meta-dot" aria-hidden="true"></span>
+              65M+ Global Learners Reached
+            </span>
+            <span class="hero-meta-item">
+              <span class="hero-meta-dot" aria-hidden="true"></span>
+              PhD Yale · MBA Emory
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure style="margin: 0;">
+            <div class="portrait-stage">
+              <div class="portrait-backdrop" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img
+                  src="./preetha-ram.jpg"
+                  alt="Portrait of Preetha Ram, PhD — Managing Partner at Pier 70 Ventures and Co-Founder of The Curie Collective"
+                  width="383"
+                  height="584"
+                  fetchpriority="high"
+                />
+              </div>
+            </div>
+            <figcaption class="portrait-caption">
+              <strong>Preetha Ram, PhD, MBA</strong>
+              <span>San Francisco Bay Area</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. Credibility Strip ==================== -->
+    <section class="credibility-strip" aria-label="Affiliations and leadership">
+      <div class="container credibility-inner">
+        <span class="credibility-label">Leadership, Investing &amp; Institutional Affiliations</span>
+        <ul class="credibility-list">
+          <li class="credibility-item">Pier 70 Ventures</li>
+          <li class="credibility-item">The Curie Collective</li>
+          <li class="credibility-item">TiE Silicon Valley</li>
+          <li class="credibility-item">WOMEN x AI</li>
+          <li class="credibility-item">Emory University</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 4. What I Do (3 Pillars) ==================== -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span>WHAT I DO</span>
+          </div>
+          <h2 class="section-title" id="work-heading">
+            Three pillars united by scientific rigor and human impact.
+          </h2>
+          <p class="section-subtitle">
+            Across venture investing, women’s health ecosystem building, and board leadership, I partner with leaders transforming complex breakthroughs into durable companies.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pillar 1: Investing -->
+          <article class="pillar-card reveal" id="investing">
+            <div class="pillar-top">
+              <span class="pillar-index">01</span>
+              <span class="pillar-tag pillar-tag--violet">Venture Capital</span>
+            </div>
+            <h3 class="pillar-title">Healthcare &amp; AI Investing</h3>
+            <div class="pillar-org">Pier 70 Ventures · Managing Partner &amp; CTO</div>
+            <p class="pillar-desc">
+              Investing in early-stage, diverse founding teams architecting the Future of Health across our 3D thesis—the convergence of drugs, devices, and AI-enabled digital health—to deliver superior returns and reduce health disparities.
+            </p>
+            <ul class="pillar-highlights">
+              <li>Recognized as Best Healthcare VC 2026 by ACG</li>
+              <li>Hands-on technical, operational &amp; Fortune 200 network support</li>
+              <li>Focus on AI/ML, precision medicine &amp; life sciences</li>
+            </ul>
+            <a href="#connect" class="pillar-link" data-config-link="pier70" id="link-pier70">
+              Explore Pier 70 Ventures
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Pillar 2: The Curie Collective -->
+          <article class="pillar-card reveal" id="curie-collective">
+            <div class="pillar-top">
+              <span class="pillar-index">02</span>
+              <span class="pillar-tag pillar-tag--teal">Ecosystem</span>
+            </div>
+            <h3 class="pillar-title">Women’s Health Ecosystem</h3>
+            <div class="pillar-org pillar-org--teal">The Curie Collective · Co-Founder</div>
+            <p class="pillar-desc">
+              Building a collaborative nonprofit ecosystem designed to close the translational gap in women’s health—uniting scientific researchers, clinicians, founders, pharma partners, and institutional investors to bring vital solutions to market.
+            </p>
+            <ul class="pillar-highlights">
+              <li>Catalyzing lab-to-market pathways for women’s health</li>
+              <li>Curated salons, clinical networks &amp; investor coalitions</li>
+              <li>Advancing overlooked research and commercial scale</li>
+            </ul>
+            <a href="#connect" class="pillar-link pillar-link--teal" data-config-link="curie" data-fallback-modal="Curie Collective" id="link-curie">
+              Discover The Curie Collective
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Pillar 3: Boards & Mentorship -->
+          <article class="pillar-card reveal" id="boards">
+            <div class="pillar-top">
+              <span class="pillar-index">03</span>
+              <span class="pillar-tag pillar-tag--violet">Governance &amp; Community</span>
+            </div>
+            <h3 class="pillar-title">Boards &amp; Mentorship</h3>
+            <div class="pillar-org">TiE Silicon Valley · WOMEN x AI (WxAi)</div>
+            <p class="pillar-desc">
+              Bringing 25+ years of science, CTO, and CEO operating experience to corporate boards, startup advisors, and global founder communities—expanding the pipeline of women check-writers, executives, and AI leaders.
+            </p>
+            <ul class="pillar-highlights">
+              <li>Board Director at Pelvital (FDA-cleared femtech) &amp; startup observer</li>
+              <li>Two-term Board Director at TiE Silicon Valley leading Partnerships</li>
+              <li>Active advocate &amp; mentor with WOMEN x AI (WxAi)</li>
+            </ul>
+            <button type="button" class="pillar-link" style="background:none;border:none;padding:0;text-align:left;" data-open-modal="Board & Advisory" id="link-boards">
+              Inquire About Board &amp; Advisory Roles
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. My Story (Timeline) ==================== -->
+    <section class="section section-tint" id="story" aria-labelledby="story-heading">
+      <div class="container story-grid">
+        <div class="reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span>MY STORY</span>
+          </div>
+          <h2 class="section-title" id="story-heading">
+            From the chemistry lab and monastic classrooms to scaling startups and venture capital.
+          </h2>
+
+          <div class="story-bio">
+            <p>
+              My career has never followed a single track—it has followed curiosity and consequence. Trained as a chemist with a PhD from Yale, I spent two decades in academia as <strong>Emory College’s first Dean of Science</strong>, reimagining undergraduate science education, launching pre-health mentoring initiatives, and co-directing a historic curriculum teaching modern science to Tibetan Buddhist monks at the invitation of His Holiness the Dalai Lama.
+            </p>
+            <p>
+              That conviction that knowledge should cross every boundary led me to co-found <strong>OpenStudy</strong>, an edtech peer-learning platform I scaled as CEO to more than 65 million global visitors, profitability, and acquisition by Brainly. Today, I bring that combined lens—scientist, operator, and strategist—to <strong>Pier 70 Ventures</strong> and <strong>The Curie Collective</strong>, backing transformative founders in healthcare, AI, and women’s health.
+            </p>
+          </div>
+
+          <div class="credentials-bar" aria-label="Academic background">
+            <div class="credential-item">
+              <span class="credential-degree">PhD, Chemistry</span>
+              <span class="credential-school">Yale University</span>
+            </div>
+            <div class="credential-item">
+              <span class="credential-degree">MBA</span>
+              <span class="credential-school">Emory University</span>
+            </div>
+            <div class="credential-item">
+              <span class="credential-degree">M.Sc. / Alumna</span>
+              <span class="credential-school">IIT Delhi</span>
+            </div>
+          </div>
+
+          <figure class="story-photo">
+            <div class="story-photo-frame">
+              <img
+                src="./preetha-dalai-lama-dharmshala.jpg"
+                alt="Preetha Ram in conversation with His Holiness the Dalai Lama in Dharamshala during the Emory–Tibet Science Initiative"
+                width="1400"
+                height="1050"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="story-photo-caption">
+              <strong>Dharamshala, India</strong> — In conversation with His Holiness the Dalai Lama while co-directing the Emory–Tibet Science Initiative.
+            </figcaption>
+          </figure>
+        </div>
+
+        <ol class="timeline reveal" aria-label="Career milestones">
+          <li class="timeline-step">
+            <div class="timeline-marker" aria-hidden="true">1</div>
+            <div class="timeline-card">
+              <span class="timeline-kicker">Academic Leadership</span>
+              <h3 class="timeline-title">Emory College’s First Dean of Science</h3>
+              <p class="timeline-desc">
+                Led science education for 1,000+ majors, launched the Emory PreHealth Mentoring Office and global science initiatives, and earned Emory’s Excellence in Teaching Award.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker" aria-hidden="true">2</div>
+            <div class="timeline-card">
+              <span class="timeline-kicker">Cross-Cultural Science</span>
+              <h3 class="timeline-title">Science Curriculum for Buddhist Monks</h3>
+              <p class="timeline-desc">
+                Co-directed the Emory–Tibet Science Initiative at the request of His Holiness the Dalai Lama, building the first modern science curriculum for Tibetan monastic universities—featured on PBS NOVA.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker" aria-hidden="true">3</div>
+            <div class="timeline-card">
+              <span class="timeline-kicker">Founder &amp; CEO</span>
+              <h3 class="timeline-title">EdTech Scaled to 65M+ Global Users</h3>
+              <p class="timeline-desc">
+                Co-founded OpenStudy, named a <em>Fast Company</em> Top 10 Most Innovative EdTech Company. Secured NSF, NIH, and Gates Foundation support, reached profitability, and exited to Brainly.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-step">
+            <div class="timeline-marker" aria-hidden="true">4</div>
+            <div class="timeline-card">
+              <span class="timeline-kicker">Present Focus</span>
+              <h3 class="timeline-title">Venture Capital &amp; Women’s Health Impact</h3>
+              <p class="timeline-desc">
+                Managing Partner &amp; CTO at Pier 70 Ventures investing in AI, life sciences, and healthcare equity, and Co-Founder of The Curie Collective accelerating women’s health innovation.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 6. Perspectives, Talks & Press ==================== -->
+    <section class="section" id="perspectives" aria-labelledby="perspectives-heading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span>PERSPECTIVES, TALKS &amp; PRESS</span>
+            </div>
+            <h2 class="section-title" id="perspectives-heading">
+              Conversations on agentic AI, women’s health, and redefining leadership.
+            </h2>
+          </div>
+
+          <button type="button" class="btn btn-secondary" data-open-modal="Speaking">
+            Invite Me to Speak
+          </button>
+        </div>
+
+        <div class="perspectives-grid">
+          <!-- Card 1: BioTechX -->
+          <article class="perspective-card reveal">
+            <div class="perspective-meta">
+              <span class="perspective-venue">BioTechX USA</span>
+              <span class="perspective-type">Keynote &amp; Judge</span>
+            </div>
+            <h3 class="perspective-title">Securing the Agentic Future</h3>
+            <p class="perspective-summary">
+              Exploring how privacy, data governance, and clinical trust unlock real digital transformation in biopharma and healthcare—moving agentic AI from pilot promises to regulated, high-impact patient care.
+            </p>
+            <div class="perspective-footer">
+              <button
+                type="button"
+                class="perspective-action"
+                data-open-modal="Speaking"
+                data-topic="Securing the Agentic Future (BioTechX)"
+              >
+                Request talk details
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Snowflake -->
+          <article class="perspective-card reveal">
+            <div class="perspective-meta">
+              <span class="perspective-venue">Snowflake</span>
+              <span class="perspective-type">Featured Panel</span>
+            </div>
+            <h3 class="perspective-title">Success Looks Like Her</h3>
+            <p class="perspective-summary">
+              Joining 100 nominated women leaders across AI, venture capital, and entrepreneurship to spotlight untold stories of resilience, broaden sponsorship, and reshape who gets seen—and funded—in technology.
+            </p>
+            <div class="perspective-footer">
+              <button
+                type="button"
+                class="perspective-action"
+                data-open-modal="Speaking"
+                data-topic="Success Looks Like Her (Snowflake)"
+              >
+                Book on women in AI &amp; VC
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: JPM 2027 Pre-Launch Salon & Writing -->
+          <article class="perspective-card reveal">
+            <div class="perspective-meta">
+              <span class="perspective-venue">The Curie Collective</span>
+              <span class="perspective-type">Salon &amp; Essays</span>
+            </div>
+            <h3 class="perspective-title">JPM 2027 Pre-Launch Salon &amp; Writing</h3>
+            <p class="perspective-summary">
+              Convening women’s health founders, clinical leaders, pharma innovators, and investors ahead of J.P. Morgan Healthcare Week 2027—paired with essays on capital markets, translational science, and equitable health.
+            </p>
+            <div class="perspective-footer">
+              <button
+                type="button"
+                class="perspective-action"
+                data-open-modal="Curie Collective"
+                data-topic="JPM 2027 Pre-Launch Salon &amp; Writing"
+              >
+                Request salon invitation
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. Beyond the Boardroom: Creativity & Curiosity ==================== -->
+    <section class="section section-tint" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span>BEYOND THE BOARDROOM</span>
+          </div>
+          <h2 class="section-title" id="interests-heading">
+            Creativity, craft, and the instinct to build.
+          </h2>
+          <p class="section-subtitle">
+            Outside of venture and governance, I spend my time painting, designing living landscapes, learning languages, traveling, and reading history. All of it draws on the same creative impulse—seeing patterns, composing from scratch, and building things that endure.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card reveal">
+            <span class="interest-kicker">Fine Art · Exhibited Painter</span>
+            <h3 class="interest-title">Painting Across Media</h3>
+            <p class="interest-desc">
+              I work across watercolor, acrylic, and oil—from fluid, luminous washes to layered, textural canvases—and have shared my work in a public exhibition of my paintings.
+            </p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-kicker">Horticulture · Spatial Design</span>
+            <h3 class="interest-title">The Garden as a 3D Canvas</h3>
+            <p class="interest-desc">
+              Gardening is where science meets sculpture. I treat my garden as a canvas in three dimensions—composing color, structure, and seasonal rhythm over time.
+            </p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-kicker">Global Curiosity</span>
+            <h3 class="interest-title">Languages &amp; Travel</h3>
+            <p class="interest-desc">
+              A lifelong love of languages deepens how I travel and listen. Stepping into another language reveals new ways of thinking—and new ways ideas cross borders.
+            </p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-kicker">Long-Horizon Perspective</span>
+            <h3 class="interest-title">History &amp; Human Stories</h3>
+            <p class="interest-desc">
+              Studying history sharpens my sense of how institutions, scientific revolutions, and cultures evolve—context that shapes how I back founders building for lasting impact.
+            </p>
+          </article>
+        </div>
+
+        <blockquote class="interests-thesis reveal">
+          “Painting, cultivating a garden, learning a language, and studying history all teach the same discipline: patient observation, creative synthesis, and the joy of building something meaningful from the ground up.”
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Warm Pre-Footer Connect Callout -->
+    <section class="section" id="connect" aria-labelledby="connect-band-heading">
+      <div class="container">
+        <div class="connect-band reveal">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span>START A CONVERSATION</span>
+            </div>
+            <h2 class="connect-band-title" id="connect-band-heading">
+              Building in healthcare, AI, or women’s health—or curating a stage?
+            </h2>
+            <p class="connect-band-text">
+              Whether you’re an early-stage founder, an event organizer inviting a keynote speaker, or a partner aligned with The Curie Collective, I’d love to hear from you.
+            </p>
+          </div>
+          <div class="connect-band-actions">
+            <button type="button" class="btn btn-primary" id="cta-speak-btn" data-open-modal="Speaking">
+              Invite Me to Speak
+            </button>
+            <button type="button" class="btn btn-secondary" id="cta-connect-btn" data-open-modal="Founder Pitch">
+              Connect Directly
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. Footer ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand-wordmark">
+            Preetha Ram<span class="brand-dot" aria-hidden="true"></span>
+          </a>
+          <p class="footer-tagline">
+            Investor, scientist, and ecosystem builder advancing women’s health, AI, and education through Pier 70 Ventures and The Curie Collective.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="#story">About &amp; Story</a></li>
+            <li><a href="#investing">Healthcare &amp; AI Investing</a></li>
+            <li><a href="#curie-collective">The Curie Collective</a></li>
+            <li><a href="#perspectives">Speaking &amp; Writing</a></li>
+            <li><a href="#interests">Beyond the Boardroom</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Connect &amp; Ventures</div>
+          <ul class="footer-links">
+            <li>
+              <a href="#connect" data-config-link="linkedin" data-fallback-modal="General" id="footer-linkedin">
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="#connect" data-config-link="pier70" id="footer-pier70">
+                Pier 70 Ventures
+              </a>
+            </li>
+            <li>
+              <a href="#connect" data-config-link="curie" data-fallback-modal="Curie Collective" id="footer-curie">
+                The Curie Collective
+              </a>
+            </li>
+            <li>
+              <a href="#connect" data-config-link="email" data-fallback-modal="Speaking" id="footer-email">
+                Email / Speaking Inquiries
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Preetha Ram. All rights reserved.</span>
+        <span>San Francisco Bay Area · Healthcare, AI &amp; Women’s Health</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== Interactive "Invite Me to Speak / Connect" Modal ==================== -->
+  <div
+    class="modal-backdrop"
+    id="connect-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span>GET IN TOUCH</span>
+          </div>
+          <h2 class="modal-title" id="modal-title">Invite Me to Speak or Connect</h2>
+          <p class="modal-subtitle">
+            Share a few details below and I’ll follow up promptly.
+          </p>
+        </div>
+
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Inquiry Type Tabs -->
+      <div class="inquiry-tabs" role="tablist" aria-label="Inquiry category">
+        <button type="button" class="inquiry-tab is-selected" role="tab" aria-selected="true" data-inquiry-type="Speaking">
+          Speaking Invitation
+        </button>
+        <button type="button" class="inquiry-tab" role="tab" aria-selected="false" data-inquiry-type="Founder Pitch">
+          Founder / Investing
+        </button>
+        <button type="button" class="inquiry-tab" role="tab" aria-selected="false" data-inquiry-type="Curie Collective">
+          Curie Collective
+        </button>
+        <button type="button" class="inquiry-tab" role="tab" aria-selected="false" data-inquiry-type="Board & Advisory">
+          Board &amp; General
+        </button>
+      </div>
+
+      <form class="modal-form" id="connect-form" novalidate>
+        <input type="hidden" id="inquiry-type-input" name="inquiryType" value="Speaking" />
+
+        <div class="form-row">
+          <div class="form-field">
+            <label class="form-label" for="sender-name">Full Name</label>
+            <input class="form-input" type="text" id="sender-name" name="name" placeholder="Dr. Jane Doe" required autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="sender-email">Email Address</label>
+            <input class="form-input" type="email" id="sender-email" name="email" placeholder="jane@organization.org" required autocomplete="email" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="sender-org">Organization / Event</label>
+          <input class="form-input" type="text" id="sender-org" name="organization" placeholder="Conference, company, or institution" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="sender-message">How can we collaborate?</label>
+          <textarea
+            class="form-textarea"
+            id="sender-message"
+            name="message"
+            placeholder="Share event dates, audience, theme, or a brief overview of what you're building..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-error" id="form-error" role="alert">
+          Please enter your name, a valid email address, and a brief message.
+        </div>
+
+        <div class="modal-form-footer">
+          <span class="modal-direct-note" id="modal-direct-note">
+            Prefer direct outreach? Update <code>SITE_CONFIG</code> to enable one-click email.
+          </span>
+          <button type="submit" class="btn btn-primary" id="modal-submit-btn">
+            Prepare Inquiry
+          </button>
+        </div>
+      </form>
+
+      <!-- Confirmation View -->
+      <div class="modal-success" id="modal-success" aria-live="polite">
+        <span class="success-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          Inquiry Ready
+        </span>
+        <h3>Thank you for reaching out, <span id="success-name">friend</span>.</h3>
+        <p id="success-message-text">
+          Your inquiry has been formatted and is ready to send. Copy your note below or launch your email client directly.
+        </p>
+        <div class="success-actions">
+          <a href="#connect" class="btn btn-primary" id="success-mailto-btn" style="display: none;">
+            Open in Email App
+          </a>
+          <button type="button" class="btn btn-secondary" id="copy-inquiry-btn">
+            Copy Inquiry Summary
+          </button>
+          <button type="button" class="btn btn-secondary" id="reset-inquiry-btn">
+            Send Another Note
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /**
+       * ============================================================
+       * SITE CONFIGURATION — Update your live URLs & email here
+       * ============================================================
+       * Leave any field empty ('') until live; empty links gracefully
+       * open the interactive Connect modal with zero broken links.
+       */
+      const SITE_CONFIG = {
+        linkedinUrl: 'https://www.linkedin.com/in/preetharam/',
+        pier70Url: 'https://www.pier70ventures.com/',
+        curieCollectiveUrl: 'https://curiecollective.org/',
+        contactEmail: 'preetharam00@gmail.com',
+      };
+
+      // Enable progressive scroll-reveal styling
+      document.documentElement.classList.add('js-ready');
+
+      // Update footer year dynamically
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Sticky header elevation on scroll
+      const header = document.getElementById('site-header');
+      const handleScroll = () => {
+        if (!header) return;
+        header.classList.toggle('is-scrolled', window.scrollY > 12);
+      };
+      handleScroll();
+      window.addEventListener('scroll', handleScroll, { passive: true });
+
+      // Configure external / email links safely from SITE_CONFIG
+      const isValidHttpUrl = (val) => typeof val === 'string' && /^https?:\/\//i.test(val.trim());
+      const isValidEmail = (val) => typeof val === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim());
+
+      const linkMap = {
+        linkedin: SITE_CONFIG.linkedinUrl,
+        pier70: SITE_CONFIG.pier70Url,
+        curie: SITE_CONFIG.curieCollectiveUrl,
+        email: SITE_CONFIG.contactEmail,
+      };
+
+      document.querySelectorAll('[data-config-link]').forEach((el) => {
+        const key = el.getAttribute('data-config-link');
+        const configured = linkMap[key] || '';
+
+        if (key === 'email' && isValidEmail(configured)) {
+          el.setAttribute('href', 'mailto:' + configured.trim());
+          el.removeAttribute('data-fallback-modal');
+        } else if (isValidHttpUrl(configured)) {
+          el.setAttribute('href', configured.trim());
+          el.setAttribute('target', '_blank');
+          el.setAttribute('rel', 'noopener noreferrer');
+          el.removeAttribute('data-fallback-modal');
+        } else {
+          // Graceful fallback: open Connect modal instead of navigating to a broken placeholder URL
+          const fallbackCategory = el.getAttribute('data-fallback-modal') || 'General';
+          el.setAttribute('href', '#connect');
+          el.addEventListener('click', (event) => {
+            event.preventDefault();
+            openModal(fallbackCategory);
+          });
+        }
+      });
+
+      // Update direct email note inside modal
+      const modalDirectNote = document.getElementById('modal-direct-note');
+      if (modalDirectNote) {
+        if (isValidEmail(SITE_CONFIG.contactEmail)) {
+          const cleanEmail = SITE_CONFIG.contactEmail.trim();
+          modalDirectNote.innerHTML = 'Or email directly at <a href="mailto:' + cleanEmail + '">' + cleanEmail + '</a>.';
+        } else if (isValidHttpUrl(SITE_CONFIG.contactEmail)) {
+          modalDirectNote.innerHTML = 'Or submit via the <a href="' + SITE_CONFIG.contactEmail.trim() + '" target="_blank" rel="noopener noreferrer">direct inquiry form</a>.';
+        } else {
+          modalDirectNote.textContent = 'Submissions generate a formatted note you can copy or send directly.';
+        }
+      }
+
+      // Mobile Navigation Drawer
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+
+      const setMobileMenu = (open) => {
+        if (!mobileMenuBtn || !mobileDrawer) return;
+        mobileDrawer.classList.toggle('is-open', open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+      };
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isOpen = mobileDrawer.classList.contains('is-open');
+          setMobileMenu(!isOpen);
+        });
+      }
+
+      document.querySelectorAll('[data-mobile-link]').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      // Scroll-spy active nav indicator
+      const navLinks = Array.from(document.querySelectorAll('[data-nav-link]'));
+      const trackedIds = ['story', 'investing', 'curie-collective', 'perspectives'];
+      const trackedSections = trackedIds
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && trackedSections.length > 0) {
+        const navObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const activeHash = '#' + entry.target.id;
+                navLinks.forEach((link) => {
+                  link.classList.toggle('is-active', link.getAttribute('href') === activeHash);
+                });
+              }
+            });
+          },
+          { rootMargin: '-25% 0px -60% 0px', threshold: 0 }
+        );
+        trackedSections.forEach((sec) => navObserver.observe(sec));
+      }
+
+      // Subtle scroll-reveal animations
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
+        );
+        revealEls.forEach((el) => revealObserver.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // ==================== Interactive Modal Logic ====================
+      const modalBackdrop = document.getElementById('connect-modal');
+      const modalCloseBtn = document.getElementById('modal-close-btn');
+      const inquiryTabs = Array.from(document.querySelectorAll('.inquiry-tab'));
+      const inquiryTypeInput = document.getElementById('inquiry-type-input');
+      const connectForm = document.getElementById('connect-form');
+      const formError = document.getElementById('form-error');
+      const modalSuccess = document.getElementById('modal-success');
+      const successNameEl = document.getElementById('success-name');
+      const successMailtoBtn = document.getElementById('success-mailto-btn');
+      const copyInquiryBtn = document.getElementById('copy-inquiry-btn');
+      const resetInquiryBtn = document.getElementById('reset-inquiry-btn');
+      const messageField = document.getElementById('sender-message');
+      const nameField = document.getElementById('sender-name');
+      const emailField = document.getElementById('sender-email');
+      const orgField = document.getElementById('sender-org');
+
+      let lastFocusedElement = null;
+      let latestSummaryText = '';
+
+      const placeholdersByCategory = {
+        Speaking: "Share event dates, location, audience profile, and themes (e.g., AI in healthcare, women's health, venture leadership)...",
+        'Founder Pitch': "Share a brief overview of your company, traction, stage, and how you're advancing healthcare or AI...",
+        'Curie Collective': "Tell us about your work in women's health—research, clinical leadership, venture, or JPM 2027 salon interest...",
+        'Board & Advisory': 'Share context on the board, advisory opportunity, or collaboration you have in mind...',
+        General: 'Share a brief note on how we can connect or collaborate...',
+      };
+
+      const selectCategory = (category) => {
+        const normalized = category === 'General' ? 'Board & Advisory' : category;
+        inquiryTabs.forEach((tab) => {
+          const matches = tab.getAttribute('data-inquiry-type') === normalized;
+          tab.classList.toggle('is-selected', matches);
+          tab.setAttribute('aria-selected', String(matches));
+        });
+        if (inquiryTypeInput) {
+          inquiryTypeInput.value = normalized;
+        }
+        if (messageField) {
+          messageField.placeholder = placeholdersByCategory[normalized] || placeholdersByCategory.General;
+        }
+      };
+
+      const openModal = (category, topic) => {
+        if (!modalBackdrop) return;
+        lastFocusedElement = document.activeElement;
+        setMobileMenu(false);
+
+        // Reset view to form state
+        if (connectForm) connectForm.style.display = 'flex';
+        if (modalSuccess) modalSuccess.classList.remove('is-visible');
+        if (formError) formError.classList.remove('is-visible');
+
+        selectCategory(category || 'Speaking');
+
+        if (topic && orgField && !orgField.value) {
+          orgField.value = topic;
+        }
+
+        modalBackdrop.classList.add('is-open');
+        modalBackdrop.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+
+        window.setTimeout(() => {
+          if (nameField) nameField.focus();
+        }, 60);
+      };
+
+      const closeModal = () => {
+        if (!modalBackdrop) return;
+        modalBackdrop.classList.remove('is-open');
+        modalBackdrop.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+          lastFocusedElement.focus();
+        }
+      };
+
+      document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const category = trigger.getAttribute('data-open-modal') || 'Speaking';
+          const topic = trigger.getAttribute('data-topic') || '';
+          openModal(category, topic);
+        });
+      });
+
+      inquiryTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          selectCategory(tab.getAttribute('data-inquiry-type'));
+        });
+      });
+
+      if (modalCloseBtn) {
+        modalCloseBtn.addEventListener('click', closeModal);
+      }
+
+      if (modalBackdrop) {
+        modalBackdrop.addEventListener('click', (event) => {
+          if (event.target === modalBackdrop) {
+            closeModal();
+          }
+        });
+      }
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          if (modalBackdrop && modalBackdrop.classList.contains('is-open')) {
+            closeModal();
+          } else if (mobileDrawer && mobileDrawer.classList.contains('is-open')) {
+            setMobileMenu(false);
+          }
+        }
+      });
+
+      if (connectForm) {
+        connectForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+
+          const name = (nameField.value || '').trim();
+          const email = (emailField.value || '').trim();
+          const org = (orgField.value || '').trim();
+          const message = (messageField.value || '').trim();
+          const category = (inquiryTypeInput.value || 'Speaking').trim();
+
+          if (!name || !isValidEmail(email) || !message) {
+            if (formError) formError.classList.add('is-visible');
+            return;
+          }
+
+          if (formError) formError.classList.remove('is-visible');
+
+          const subject = '[' + category + '] Inquiry from ' + name + (org ? ' (' + org + ')' : '');
+          latestSummaryText =
+            'Category: ' + category + '\n' +
+            'From: ' + name + ' <' + email + '>' + '\n' +
+            (org ? 'Organization / Event: ' + org + '\n' : '') +
+            '\nMessage:\n' + message;
+
+          if (successNameEl) {
+            successNameEl.textContent = name;
+          }
+
+          if (successMailtoBtn) {
+            if (isValidEmail(SITE_CONFIG.contactEmail)) {
+              const mailtoHref =
+                'mailto:' +
+                SITE_CONFIG.contactEmail.trim() +
+                '?subject=' +
+                encodeURIComponent(subject) +
+                '&body=' +
+                encodeURIComponent(latestSummaryText);
+              successMailtoBtn.setAttribute('href', mailtoHref);
+              successMailtoBtn.style.display = 'inline-flex';
+            } else {
+              successMailtoBtn.style.display = 'none';
+            }
+          }
+
+          connectForm.style.display = 'none';
+          if (modalSuccess) modalSuccess.classList.add('is-visible');
+        });
+      }
+
+      if (copyInquiryBtn) {
+        copyInquiryBtn.addEventListener('click', async () => {
+          if (!latestSummaryText) return;
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(latestSummaryText);
+              copyInquiryBtn.textContent = 'Copied to Clipboard';
+              window.setTimeout(() => {
+                copyInquiryBtn.textContent = 'Copy Inquiry Summary';
+              }, 2200);
+            }
+          } catch (_) {
+            copyInquiryBtn.textContent = 'Copy Unavailable';
+          }
+        });
+      }
+
+      if (resetInquiryBtn) {
+        resetInquiryBtn.addEventListener('click', () => {
+          if (connectForm) {
+            connectForm.reset();
+            connectForm.style.display = 'flex';
+          }
+          if (modalSuccess) modalSuccess.classList.remove('is-visible');
+          selectCategory('Speaking');
+          if (nameField) nameField.focus();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
